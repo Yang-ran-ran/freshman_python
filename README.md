@@ -1,0 +1,2 @@
+# freshman_python
+本库尽量将python中每一个知识点都会练习一遍，同时还会不断的更新一些比较新颖的代码，致力于新学习于python的freshman，同时也给想要进阶python的Advanced提供必要的帮助以及给想要新颖操作的friends提供思路。
